@@ -8,8 +8,10 @@ from dotenv import load_dotenv
 #===========================
 # 1. Configurações iniciais
 #===========================
-load_dotenv(".env")
-client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
+#load_dotenv(".env")
+api_key = st.secrets["GEMINI_API_KEY"]
+#client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
+client = genai.Client(api_key=api_key)
 st.set_page_config(page_title="Der Satz-Ingenieur")
 
 #===============================
