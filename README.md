@@ -50,8 +50,6 @@ I gained practical experience in application security. I learned the importance 
 
 This project challenged me to think about **User Experience** from a student's perspective. I realized that a simple "Correct/Incorrect" message isn't enough for learning. I had to get creative with how to display grammar rules visually, using colors and bold text to make the complex "German sentence engine" easier to visualize and understand.
 
-Write a text
-
 ## 💭 How can it be improved?
 
 - Add responsive layout for mobile devices.
