@@ -72,3 +72,8 @@ To run the project in your local environment, follow these steps:
 ```python
 GEMINI_API_KEY = "your_key_here"
 ```
+
+## 🍿 Video
+
+[Gravação de tela de 2026-02-18 13-25-16.webm](https://github.com/user-attachments/assets/f0deb30c-65fb-4bc0-8813-d335f9f86003)
+
